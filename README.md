@@ -1,0 +1,1 @@
+"# Aqui podras encontrar el desarrollo de una aplicacion para dispositivos moviles, realizada en Kotlin. Esta app le permite al usuario poder registrar viajes que haya hecho dandole laopcion de subir fotos, videos, indicando el lugar y la fecha del mismo, ademas de contar con otras funciones. Esta aplicacion esta realizada con fines educativos." 
