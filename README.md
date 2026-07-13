@@ -5,8 +5,8 @@ Aquí podrás encontrar el desarrollo de una aplicación para dispositivos móvi
 ## 🚀 Tecnologías y Herramientas Utilizadas
 - **Lenguaje:** Kotlin
 - **Entorno de Desarrollo:** Android Studio
-- **Componentes Multimedia:** Gestión y almacenamiento de fotos y videos locales/en la nube.
-- **Conceptos Clave:** Ciclo de vida de una actividad, diseño de interfaces móviles (XML / Jetpack Compose), persistencia de datos (fechas y ubicaciones), navegación entre pantallas y gestión de hilos.
+- **Componentes Multimedia:** Gestión y almacenamiento de fotos y videos locales.
+- **Conceptos Clave:** Ciclo de vida de una aplicación móvil, diseño de interfaces de usuario (UI), persistencia de datos (fechas y ubicaciones) y navegación entre pantallas.
 
 ---
 📬 *Proyecto desarrollado como parte de mi especialización técnica en Desarrollo de Aplicaciones Multiplataforma (DAM).*
